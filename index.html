@@ -61,31 +61,8 @@ li::before{content:"◆";font-size:8px;line-height:26px;color:var(--fg)}
 .grid figure{position:relative;aspect-ratio:4/3;border:1px dashed #333;display:flex;align-items:center;justify-content:center;color:#444;font-size:11px;letter-spacing:.25em;text-transform:uppercase;overflow:hidden;background:rgba(255,255,255,.015)}
 .grid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:.4s}
 .grid img:hover{filter:none;transform:scale(1.04)}
-.grid img{cursor:zoom-in}
-#lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(20px + env(safe-area-inset-bottom,0px));cursor:zoom-out}
-#lb.on{display:flex;animation:fade .3s ease}
-#lb img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 0 60px rgba(255,255,255,.12)}
-#lb button{position:absolute;background:none;border:1px solid #444;color:#fff;width:46px;height:46px;font-size:24px;cursor:pointer;transition:.3s}
-#lb button:hover{border-color:#fff;box-shadow:0 0 16px rgba(255,255,255,.5)}
-#lb .x{top:calc(16px + env(safe-area-inset-top,0px));right:16px}
-#lb .pv{left:16px;top:50%}
-#lb .nx{right:16px;top:50%}
-.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:10px}
-.svc .card{margin:0}
-.svc h3,.step h3,.reg h3{font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
-.svc p,.step p,.reg p{font-size:14px;line-height:1.7;margin:0}
-.step{display:flex;gap:22px;padding:20px 0;border-bottom:1px solid var(--line)}
-.step b{font-size:34px;font-weight:200;color:#fff;text-shadow:0 0 14px rgba(255,255,255,.6);min-width:54px}
-.reg{border:1px solid var(--line);padding:20px 24px;margin-bottom:12px}
-.reg.soon{border-style:dashed;text-align:center;color:var(--mut)}
-.reg.soon h3{text-shadow:0 0 14px rgba(255,255,255,.5)}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;color:var(--fg);list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::after{content:"+";font-size:20px;line-height:20px}
-details[open] summary::after{content:"−"}
-details p{margin:12px 0 0;font-size:15px}
 footer{position:fixed;bottom:calc(10px + env(safe-area-inset-bottom,0px));width:100%;text-align:center;font-size:10px;letter-spacing:.3em;color:#444;z-index:2;pointer-events:none}
-@media(max-width:600px){header{padding:14px 16px}nav{gap:14px}nav a{font-size:10px;letter-spacing:.12em}.logo{font-size:17px;gap:8px}header{flex-wrap:wrap;gap:6px}nav{gap:10px}nav a{font-size:9px}.page{padding-top:120px}.page{padding:90px 20px 60px}}
+@media(max-width:600px){header{padding:14px 16px}nav{gap:14px}nav a{font-size:10px;letter-spacing:.12em}.logo{font-size:17px;gap:8px}.page{padding:90px 20px 60px}}
 </style>
 </head>
 <body>
@@ -99,7 +76,7 @@ footer{position:fixed;bottom:calc(10px + env(safe-area-inset-bottom,0px));width:
 <header>
 <a class="logo" href="#home" aria-label="RN electrics">
 <svg viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="1.5"><circle cx="20" cy="20" r="18"/><path d="M22 6 11 22h8l-2 12 12-17h-8z" fill="#fff" stroke="none"/></svg><span>RN</span></a>
-<nav><a href="#home" data-p="home">Start</a><a href="#o-nas" data-p="o-nas">O nas</a><a href="#uslugi" data-p="uslugi">Usługi</a><a href="#zdjecia" data-p="zdjecia">Zdjęcia</a><a href="#kontakt" data-p="kontakt">Kontakt</a></nav>
+<nav><a href="#home" data-p="home">Start</a><a href="#o-nas" data-p="o-nas">O nas</a><a href="#zdjecia" data-p="zdjecia">Zdjęcia</a><a href="#kontakt" data-p="kontakt">Kontakt</a></nav>
 </header>
 <main>
 <section class="page" id="home">
@@ -113,44 +90,11 @@ footer{position:fixed;bottom:calc(10px + env(safe-area-inset-bottom,0px));width:
 <section class="page" id="o-nas"><div class="wrap">
 <h1>O nas</h1><div class="bar"></div>
 <p>Jesteśmy profesjonalnymi elektrykami, skończyliśmy szkołę branżową pierwszego oraz drugiego stopnia. Jeszcze przed rozpoczęciem nauki sporo wiedzieliśmy o tej branży i od początku chcieliśmy w niej być.</p>
-<p>Pochodzimy z małego miasteczka Sienno na Mazowszu. Stamtąd wyniosłyśmy szacunek do ciężkiej pracy i słowa danego klientowi, a z biegiem lat z lokalnej ekipy wyrosła firma działająca w kilku województwach.</p>
 <p>Prąd to nie tylko zawód, ale nasza pasja. Każde zlecenie traktujemy indywidualnie: od dokładnego planu, przez staranne wykonanie, po sprawdzenie i pomiary końcowe. Stawiamy na jakość materiałów, czystość pracy i uczciwe podejście do klienta.</p>
 <h2>Czym się zajmujemy</h2>
 <ul><li>Instalacje elektryczne w domach i mieszkaniach</li><li>Modernizacja i wymiana starych instalacji</li><li>Rozdzielnice, zabezpieczenia i pomiary</li><li>Oświetlenie, gniazda i systemy inteligentnego domu</li><li>Szybkie usuwanie awarii</li></ul>
-<h2>Dlaczego my</h2>
-<ul><li>Wykształcenie kierunkowe: szkoła branżowa I i II stopnia</li><li>Bezpłatna wycena i oględziny</li><li>Pomiary oraz protokoły po zakończeniu prac</li><li>Gwarancja na wykonane usługi</li><li>Czysta praca i terminowość</li><li>Szybka reakcja na awarie</li></ul>
-<h2>Zasięg działania</h2>
-<div class="reg"><h3>Dolnośląskie</h3><p>Główne biuro: Wrocław</p></div>
-<div class="reg"><h3>Świętokrzyskie</h3><p>Filie: Ostrowiec Świętokrzyski, Kielce</p></div>
-<div class="reg"><h3>Mazowieckie</h3><p>Filie: Radom, Warszawa</p></div>
-<div class="reg soon"><h3>Rynek międzynarodowy już niedługo</h3><p>Stale się rozwijamy i nie zatrzymujemy się na granicach Polski.</p></div>
 <h2>Nasze wartości</h2>
 <p>Bezpieczeństwo ponad wszystko, terminowość i jasna komunikacja. Obiecujemy tylko to, co jesteśmy w stanie zrobić dobrze.</p>
-</div></section>
-
-<section class="page" id="uslugi"><div class="wrap" style="max-width:1000px">
-<h1>Usługi</h1><div class="bar"></div>
-<p>Wykonujemy pełen zakres prac elektrycznych dla domów, mieszkań i firm.</p>
-<div class="svc">
-<div class="card"><h3>Instalacje elektryczne</h3><p>Nowe instalacje w domach, mieszkaniach i lokalach.</p></div>
-<div class="card"><h3>Modernizacja</h3><p>Wymiana starych instalacji na nowoczesne i bezpieczne.</p></div>
-<div class="card"><h3>Rozdzielnice</h3><p>Montaż i modernizacja rozdzielnic oraz zabezpieczeń.</p></div>
-<div class="card"><h3>Pomiary</h3><p>Pomiary elektryczne i protokoły odbiorcze.</p></div>
-<div class="card"><h3>Oświetlenie</h3><p>Oświetlenie wewnętrzne, zewnętrzne i LED.</p></div>
-<div class="card"><h3>Gniazda i punkty</h3><p>Montaż gniazd, włączników i punktów świetlnych.</p></div>
-<div class="card"><h3>Smart home</h3><p>Inteligentne sterowanie oświetleniem i domem.</p></div>
-<div class="card"><h3>Uziemienia i odgromówki</h3><p>Instalacje uziemiające i odgromowe.</p></div>
-<div class="card"><h3>Ładowarki EV</h3><p>Montaż stacji ładowania samochodów elektrycznych.</p></div>
-<div class="card"><h3>Obiekty komercyjne</h3><p>Instalacje dla firm, biur i obiektów usługowych.</p></div>
-<div class="card"><h3>Awarie</h3><p>Szybka diagnoza i usuwanie usterek.</p></div>
-</div>
-<h2 style="margin-top:60px">Etapy pracy</h2>
-<div class="step"><b>01</b><div><h3>Kontakt</h3><p>Zgłaszasz potrzebę telefonicznie lub mailowo, a my ustalamy najważniejsze szczegóły.</p></div></div>
-<div class="step"><b>02</b><div><h3>Oględziny i wycena</h3><p>Sprawdzamy miejsce prac i przygotowujemy bezpłatną wycenę.</p></div></div>
-<div class="step"><b>03</b><div><h3>Plan i harmonogram</h3><p>Ustalamy zakres, materiały i termin realizacji.</p></div></div>
-<div class="step"><b>04</b><div><h3>Wykonanie</h3><p>Realizujemy prace starannie, zgodnie z normami i w czystości.</p></div></div>
-<div class="step"><b>05</b><div><h3>Pomiary i odbiór</h3><p>Wykonujemy pomiary, przekazujemy protokoły i wspólnie odbieramy pracę.</p></div></div>
-<div class="step"><b>06</b><div><h3>Gwarancja i wsparcie</h3><p>Zostajemy do Twojej dyspozycji także po zakończeniu zlecenia.</p></div></div>
 </div></section>
 
 <section class="page" id="zdjecia"><div class="wrap" style="max-width:1100px">
@@ -172,19 +116,11 @@ footer{position:fixed;bottom:calc(10px + env(safe-area-inset-bottom,0px));width:
 <div class="card"><small>E-mail</small><a href="mailto:example@example.com">example@example.com</a></div>
 <div class="card"><small>Telefon</small><a href="tel:+48000000000">+48 000 000 000</a></div>
 <div class="card"><small>Godziny pracy</small><a style="font-size:18px">Pon–Pt 8:00–18:00</a></div>
-<h2 style="margin-top:60px">Najczęstsze pytania</h2>
-<details><summary>Czy wycena jest płatna?</summary><p>Nie, oględziny i wycena są bezpłatne.</p></details>
-<details><summary>Jak szybko możecie przyjechać?</summary><p>Termin zależy od obłożenia i lokalizacji. W przypadku awarii staramy się reagować jak najszybciej.</p></details>
-<details><summary>Czy dajecie gwarancję na prace?</summary><p>Tak, na wykonane usługi udzielamy gwarancji. Szczegóły ustalamy przy zleceniu.</p></details>
-<details><summary>Czy wykonujecie pomiary i wydajecie protokoły?</summary><p>Tak, po zakończeniu prac wykonujemy pomiary i przekazujemy protokoły.</p></details>
-<details><summary>W jakich regionach pracujecie?</summary><p>Działamy w województwach dolnośląskim, świętokrzyskim i mazowieckim, z biurami we Wrocławiu, Kielcach, Ostrowcu Świętokrzyskim, Radomiu i Warszawie.</p></details>
-<details><summary>Czy realizujecie zlecenia dla firm?</summary><p>Tak, obsługujemy zarówno klientów prywatnych, jak i firmy.</p></details>
 </div></section>
 </main>
-<div id="lb" aria-label="Podgląd zdjęcia"><button class="x" aria-label="Zamknij">×</button><button class="pv" data-d="-1" aria-label="Poprzednie">‹</button><img alt=""><button class="nx" data-d="1" aria-label="Następne">›</button></div>
 <footer>© RN ELECTRICS</footer>
 <script>
-const pages=["home","o-nas","uslugi","zdjecia","kontakt"];
+const pages=["home","o-nas","zdjecia","kontakt"];
 function show(){
   let h=(location.hash||"#home").slice(1);
   if(!pages.includes(h))h="home";
@@ -209,13 +145,6 @@ const W=(x-gap+P)*s,H=(6+2*P)*s;
 el.setAttribute("viewBox",`0 0 ${W} ${H}`);
 el.innerHTML=`<defs><linearGradient id="g${id}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="${W*.3}" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="${-W*.3} 0;${W} 0;${W} 0" keyTimes="0;.3;1" dur="7s" begin="${k}s" repeatCount="indefinite"/></linearGradient></defs><g class="base">${paths}</g><g class="sweep" stroke="url(#g${id})">${paths}</g><g class="nd">${nodes}</g>`}
 circ("rn","RN",0);circ("el","electrics",1.2);
-const lb=document.getElementById("lb"),lbi=lb.querySelector("img");let cur=-1;
-const imgs=()=>[...document.querySelectorAll(".grid img")];
-function openLb(i){const a=imgs();if(!a.length)return;cur=(i+a.length)%a.length;lbi.src=a[cur].src;lbi.alt=a[cur].alt;lb.classList.add("on")}
-function closeLb(){lb.classList.remove("on")}
-document.querySelector(".grid").addEventListener("click",e=>{if(e.target.tagName==="IMG")openLb(imgs().indexOf(e.target))});
-lb.addEventListener("click",e=>{const d=e.target.dataset.d;if(d){e.stopPropagation();openLb(cur+ +d)}else closeLb()});
-addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")closeLb();if(e.key==="ArrowRight")openLb(cur+1);if(e.key==="ArrowLeft")openLb(cur-1)});
 addEventListener("hashchange",show);show();
 </script>
 </body>
